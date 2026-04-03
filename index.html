@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+.card{
+    width: 400px;
+    padding: 40px;
+    border-radius: 25px;
+    background-color: black;
+    box-shadow:
+    10px 10px 20px red;
+
+
+}
+
+.card h1{
+    color: white;
+    font-size: 46px;
+}
+.card p{
+    color: white;
+    font-size: 45px;
+    margin: 20px 0;
+}
+.buttons button {
+border-radius: 6px;
+border:none;
+padding: 10px;
+margin: 8px;
+font-size: 15px;
+}
+    </style>
+</head>
+
+<body>
+    <center>
+        <div class="card">
+            <h1>CounterEx⏱</h1>
+            <p id="count">0</p>
+        <div class="buttons">
+            <button onclick="increment()">Increment</button>
+            <button onclick="reset()">Reset</button>
+            <button onclick="decrement()">Decrement</button>
+        </div></div>
+    </center>
+    <script src="taks3.js"></script>
+</body>
+
+</html>
